@@ -11,7 +11,7 @@ const ICONS = {
   github: 'https://cdn.jsdelivr.net/npm/simple-icons@16.7.0/icons/github.svg',
   linkedin: 'https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg',
   leetcode: 'https://cdn.jsdelivr.net/npm/simple-icons@16.7.0/icons/leetcode.svg',
-  site: 'profile/dark-avatar-full.png',
+  site: 'profile/terminal-avatar-mono.png',
 };
 
 // Card layout
