@@ -1,6 +1,6 @@
 ### Hi there 👋, Glad to have you here!
 #### I’m Michael — nice to meet you.
-![](/profile/preview.png)
+![](/profile/preview.webp)
 
 From time to time, I create something — you're welcome to explore it.
 
