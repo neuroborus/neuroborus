@@ -38,6 +38,7 @@ From time to time, I create something — you're welcome to explore it.
 
 #### Others
 - [`vocabulary-bot`](https://github.com/neuroborus/vocabulary-bot) — Go Telegram vocabulary assistant that imports words from PocketBook notes and Google Sheets, merges them in MongoDB, and sends spaced-repetition review cards.
+- [`nas-surveillance`](https://github.com/neuroborus/nas-surveillance) — Lightweight, self-hosted Rust surveillance for NAS and home servers, with visual change detection, event-driven video and audio recording, and extensible adapters for remote control and notifications, including Telegram.
 
 ### Skills
 **Backend Development**  
